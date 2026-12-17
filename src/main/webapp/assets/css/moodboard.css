@@ -1,0 +1,497 @@
+/* =========================================
+   THE ATELIER — MOODBOARD
+========================================= */
+
+.mb-page {
+    --wine: #632b35;
+    --cream: #f8f4ec;
+    --gold: #b59b72;
+    --ink: #302923;
+
+    max-width: 1400px;
+    margin: auto;
+    padding: 65px 5%;
+    color: var(--ink);
+}
+
+.mb-page * {
+    box-sizing: border-box;
+}
+
+.mb-heading {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 65px;
+}
+
+.mb-eyebrow {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: var(--gold);
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.mb-heading h1 {
+    font-family: Georgia, serif;
+    font-weight: 400;
+    font-size: clamp(45px, 6vw, 76px);
+    color: var(--wine);
+    margin: 18px 0;
+}
+
+.mb-heading p,
+.mb-archive > p {
+    color: #82776d;
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+.mb-workspace {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 35px;
+    align-items: start;
+}
+
+.mb-controls {
+    background: #fffdf8;
+    border: 1px solid #e4dbce;
+    padding: 35px;
+}
+
+.mb-controls h2,
+.mb-archive h2 {
+    font-family: Georgia, serif;
+    font-weight: 400;
+    color: var(--wine);
+    font-size: 35px;
+    margin: 15px 0 30px;
+}
+
+.mb-controls label {
+    display: block;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin: 25px 0 10px;
+}
+
+.mb-controls input[type="text"],
+.mb-controls select,
+.mb-controls textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ded4c6;
+    background: #faf7f1;
+    color: var(--ink);
+    font: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+.mb-controls input:focus,
+.mb-controls select:focus,
+.mb-controls textarea:focus {
+    border-color: var(--wine);
+}
+
+.mb-controls textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+.mb-colour-inputs {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 9px;
+}
+
+.mb-colour-inputs input {
+    width: 100%;
+    height: 55px;
+    border: 1px solid #e1d7ca;
+    background: transparent;
+    padding: 3px;
+    cursor: pointer;
+}
+
+.mb-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.mb-button {
+    border: 1px solid var(--wine);
+    padding: 12px 18px;
+    cursor: pointer;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: 0.25s ease;
+}
+
+.mb-primary {
+    background: var(--wine);
+    color: white;
+}
+
+.mb-primary:hover {
+    background: #472029;
+}
+
+.mb-outline {
+    background: transparent;
+    color: var(--wine);
+}
+
+.mb-outline:hover {
+    background: var(--wine);
+    color: white;
+}
+
+/* LIVE PREVIEW */
+
+.mb-preview {
+    padding: 25px;
+    background: #eae3d8;
+}
+
+.mb-preview-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 20px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #756b60;
+}
+
+.mb-canvas {
+    --c1: #632b35;
+    --c2: #e8dcc8;
+    --c3: #b59b72;
+    --c4: #30352c;
+    --c5: #f6f1e8;
+
+    background: var(--c5);
+    color: #302923;
+    padding: 35px;
+    box-shadow: 0 10px 30px #00000010;
+    transition: background 0.3s;
+}
+
+.mb-canvas-title {
+    text-align: center;
+    padding: 20px 0 35px;
+    overflow-wrap: anywhere;
+}
+
+.mb-canvas-title small {
+    letter-spacing: 5px;
+    font-size: 10px;
+}
+
+.mb-canvas-title h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(25px, 4vw, 44px);
+    font-weight: 400;
+    margin: 18px 0 10px;
+}
+
+.mb-canvas-title p {
+    font-style: italic;
+    font-family: Georgia, serif;
+    font-size: 18px;
+}
+
+.mb-art-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.mb-art-grid > div {
+    position: relative;
+    min-width: 0;
+    height: 240px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mb-art-grid > div > span {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    font-size: 11px;
+}
+
+.mb-art-grid small {
+    position: absolute;
+    bottom: 12px;
+    left: 8px;
+    right: 8px;
+    text-align: center;
+    font-size: 8px;
+    letter-spacing: 1px;
+}
+
+.mb-art-one {
+    background: var(--c2);
+}
+
+.mb-art-two {
+    background: var(--c3);
+}
+
+.mb-art-three {
+    background: var(--c4);
+    color: white;
+}
+
+.mb-arch {
+    width: 65%;
+    height: 65%;
+    background: var(--c1);
+    border-radius: 100px 100px 0 0;
+    box-shadow: 8px 8px 0 var(--c3);
+}
+
+.mb-pattern {
+    width: 75%;
+    height: 65%;
+    background-color: var(--c2);
+    border: 5px solid var(--c5);
+    transform: rotate(-8deg);
+    box-shadow: 5px 8px 15px #00000020;
+}
+
+.mb-circle {
+    width: 70%;
+    aspect-ratio: 1;
+    background: var(--c3);
+    border: 12px solid var(--c1);
+    border-radius: 50%;
+    box-shadow: 0 0 0 5px var(--c2);
+}
+
+.mb-preview-palette {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    margin-top: 20px;
+}
+
+.mb-preview-palette > div {
+    min-height: 75px;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    padding: 10px 2px;
+    font-size: 10px;
+}
+
+.mb-story {
+    margin: 25px 0;
+    padding: 25px 0;
+    border-top: 1px solid currentColor;
+    border-bottom: 1px solid currentColor;
+    text-align: center;
+}
+
+.mb-story span {
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.mb-story p {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    font-style: italic;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.mb-canvas-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 8px;
+    letter-spacing: 2px;
+}
+
+/* SAVED MOODBOARDS */
+
+.mb-archive {
+    margin-top: 90px;
+}
+
+.mb-archive h2 {
+    margin-bottom: 12px;
+}
+
+.mb-empty {
+    margin-top: 35px;
+    padding: 65px 20px;
+    border: 1px dashed #cdbda6;
+    text-align: center;
+    background: #faf7f1;
+}
+
+.mb-empty span {
+    font-size: 40px;
+    color: var(--gold);
+}
+
+.mb-empty h3 {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-weight: 400;
+    color: var(--wine);
+}
+
+.mb-empty p {
+    color: #82776d;
+}
+
+.mb-saved-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.mb-saved-card {
+    background: #fffdf8;
+    border: 1px solid #e4dbce;
+    transition: transform 0.25s;
+}
+
+.mb-saved-card:hover {
+    transform: translateY(-5px);
+}
+
+.mb-saved-palette {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    height: 110px;
+}
+
+.mb-saved-content {
+    padding: 25px;
+    overflow-wrap: anywhere;
+}
+
+.mb-saved-content h3 {
+    font-family: Georgia, serif;
+    font-size: 26px;
+    font-weight: 400;
+    color: var(--wine);
+    margin: 15px 0;
+}
+
+.mb-saved-content p {
+    color: #82776d;
+    line-height: 1.7;
+    font-size: 14px;
+    white-space: pre-wrap;
+}
+
+.mb-card-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.mb-delete {
+    background: transparent;
+    border: none;
+    color: #9e4650;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.mb-delete:hover {
+    text-decoration: underline;
+}
+
+.mb-quote {
+    background: var(--wine);
+    color: #f8f4ec;
+    padding: 65px 30px;
+    text-align: center;
+    margin-top: 75px;
+}
+
+.mb-quote span {
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #d6bb91;
+}
+
+.mb-quote h2 {
+    font-family: Georgia, serif;
+    font-size: 35px;
+    font-weight: 400;
+    font-style: italic;
+    max-width: 700px;
+    margin: 25px auto 0;
+    line-height: 1.5;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+
+    .mb-workspace {
+        grid-template-columns: 1fr;
+    }
+
+    .mb-saved-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .mb-page {
+        padding: 40px 4%;
+    }
+
+    .mb-controls,
+    .mb-preview {
+        padding: 20px;
+    }
+
+    .mb-canvas {
+        padding: 15px;
+    }
+
+    .mb-art-grid > div {
+        height: 150px;
+    }
+
+    .mb-art-grid small {
+        font-size: 6px;
+    }
+
+    .mb-saved-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mb-preview-palette > div {
+        font-size: 8px;
+    }
+
+    .mb-quote h2 {
+        font-size: 25px;
+    }
+
+}

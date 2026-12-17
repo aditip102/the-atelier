@@ -1,0 +1,719 @@
+/* ========================================
+   THE ATELIER — RUNWAY
+   ======================================== */
+
+.runway-page,
+.runway-modal {
+    --rw-cream: #f8f5ef;
+    --rw-ink: #29251f;
+    --rw-gold: #a68a64;
+    --rw-muted: #80776d;
+    --rw-border: #ded6ca;
+}
+
+.runway-page {
+    background: var(--rw-cream);
+    color: var(--rw-ink);
+    min-height: 100vh;
+}
+
+.runway-page [hidden] {
+    display: none !important;
+}
+
+
+/* ========================================
+   HERO
+   ======================================== */
+
+.runway-hero {
+    text-align: center;
+    padding: 110px 25px 90px;
+    background: linear-gradient(
+            135deg,
+            #f8f5ef,
+            #e8dfd2
+    );
+}
+
+.runway-eyebrow {
+    font-size: 10px;
+    letter-spacing: 4px;
+    font-weight: 600;
+    color: #a68a64;
+}
+
+.runway-hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(65px, 10vw, 125px);
+    font-weight: 400;
+    letter-spacing: -5px;
+    margin: 25px 0 10px;
+}
+
+.runway-hero h1 span {
+    color: var(--rw-gold);
+}
+
+.runway-subtitle {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 25px;
+    color: var(--rw-muted);
+}
+
+.runway-intro {
+    max-width: 550px;
+    margin: 25px auto 35px;
+    line-height: 1.9;
+    font-size: 14px;
+    color: var(--rw-muted);
+}
+
+.runway-button {
+    display: inline-block;
+    padding: 16px 30px;
+    background: #29251f;
+    color: #fff;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.runway-button:hover {
+    background: #a68a64;
+    color: white;
+}
+
+
+/* ========================================
+   STATISTICS
+   ======================================== */
+
+.runway-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border-top: 1px solid var(--rw-border);
+    border-bottom: 1px solid var(--rw-border);
+    padding: 35px 5%;
+}
+
+.runway-stat {
+    text-align: center;
+    border-right: 1px solid var(--rw-border);
+}
+
+.runway-stat:last-child {
+    border: none;
+}
+
+.runway-stat strong {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 42px;
+    font-weight: 400;
+}
+
+.runway-stat span {
+    display: block;
+    margin-top: 10px;
+    color: var(--rw-muted);
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+
+/* ========================================
+   EXHIBITION
+   ======================================== */
+
+.runway-exhibition {
+    max-width: 1450px;
+    margin: auto;
+    padding: 80px 6%;
+}
+
+.exhibition-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 35px;
+}
+
+.exhibition-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    font-weight: 400;
+    margin: 12px 0 0;
+}
+
+#designCount {
+    font-size: 13px;
+    color: var(--rw-muted);
+}
+
+
+/* ========================================
+   FILTERS
+   ======================================== */
+
+.runway-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+.runway-filters input,
+.runway-filters select,
+.runway-filters button {
+    padding: 14px 18px;
+    border: 1px solid var(--rw-border);
+    background: transparent;
+    color: var(--rw-ink);
+    font: inherit;
+    font-size: 13px;
+}
+
+.runway-filters input {
+    flex: 1;
+    min-width: 200px;
+}
+
+.runway-filters select {
+    min-width: 150px;
+}
+
+.runway-filters button {
+    cursor: pointer;
+}
+
+.runway-filters button:hover {
+    background: #29251f;
+    color: white;
+}
+
+
+/* ========================================
+   DESIGN GRID
+   ======================================== */
+
+.runway-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.runway-card {
+    background: #fffdf9;
+    border: 1px solid var(--rw-border);
+    overflow: hidden;
+    transition: transform 0.35s, box-shadow 0.35s;
+}
+
+.runway-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px #29251f12;
+}
+
+
+/* ========================================
+   GARMENT ART
+   ======================================== */
+
+.runway-art {
+    position: relative;
+    height: 330px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(
+            ellipse at center,
+            #faf8f3,
+            #e7dfd2
+    );
+    overflow: hidden;
+}
+
+.look-number {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #80776d;
+}
+
+.art-label {
+    position: absolute;
+    bottom: 18px;
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: #80776d;
+}
+
+.garment-illustration {
+    width: 75%;
+    height: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.4s;
+}
+
+.garment-illustration svg {
+    width: 100%;
+    height: 100%;
+    filter: drop-shadow(5px 10px 7px #00000020);
+}
+
+.runway-card:hover .garment-illustration {
+    transform: scale(1.07);
+}
+
+
+/* ========================================
+   CARD DETAILS
+   ======================================== */
+
+.runway-card-body {
+    padding: 25px;
+}
+
+.design-category {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--rw-gold);
+}
+
+.runway-card h3 {
+    font-family: Georgia, serif;
+    font-size: 29px;
+    font-weight: 400;
+    margin: 12px 0;
+    overflow-wrap: anywhere;
+}
+
+.design-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    color: var(--rw-muted);
+    font-size: 12px;
+}
+
+.design-color {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 22px 0;
+    font-size: 12px;
+    color: var(--rw-muted);
+}
+
+.color-dot {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 1px solid #00000015;
+}
+
+.view-design {
+    background: transparent;
+    border: none;
+    border-top: 1px solid var(--rw-border);
+    width: 100%;
+    padding: 18px 0 0;
+    text-align: left;
+    color: var(--rw-ink);
+    font-size: 12px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.view-design:hover {
+    color: var(--rw-gold);
+}
+
+
+/* ========================================
+   EMPTY STATE
+   ======================================== */
+
+.runway-empty {
+    padding: 85px 25px;
+    text-align: center;
+    border: 1px dashed var(--rw-border);
+}
+
+.empty-symbol {
+    font-size: 60px;
+    color: var(--rw-gold);
+}
+
+.runway-empty h2 {
+    font-family: Georgia, serif;
+    font-weight: 400;
+    font-size: 36px;
+}
+
+.runway-empty p {
+    color: var(--rw-muted);
+    margin: 20px 0 30px;
+}
+
+
+/* ========================================
+   QUOTE
+   ======================================== */
+
+.runway-quote {
+    background: #29251f;
+    color: #f8f5ef;
+    text-align: center;
+    padding: 90px 25px;
+}
+
+.runway-quote span {
+    color: #c7ae8b;
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+.runway-quote h2 {
+    max-width: 750px;
+    margin: 30px auto;
+    font-family: Georgia, serif;
+    font-weight: 400;
+    font-style: italic;
+    font-size: clamp(28px, 4vw, 48px);
+    line-height: 1.5;
+}
+
+.runway-quote p {
+    font-size: 10px;
+    letter-spacing: 5px;
+    color: #c7ae8b;
+}
+
+
+/* ========================================
+   DESIGN MODAL — CORRECTED
+   ======================================== */
+
+.runway-modal {
+    position: fixed;
+
+    /* Centre the modal in the viewport */
+
+    inset: 0;
+    margin: auto;
+
+    width: min(850px, 92vw);
+    max-width: calc(100vw - 32px);
+    max-height: 88vh;
+    max-height: 88dvh;
+
+    height: fit-content;
+
+    padding: 0;
+    border: none;
+
+    background: #fffdf9;
+    color: #29251f;
+
+    box-sizing: border-box;
+    overflow: auto;
+
+    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.25);
+
+    scrollbar-width: thin;
+    scrollbar-color: #a68a64 #f8f5ef;
+}
+
+.runway-modal:not([open]) {
+    display: none;
+}
+
+.runway-modal[open] {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    animation: runwayModalEntrance 0.3s ease-out;
+}
+
+
+/* MODAL ENTRANCE ANIMATION */
+
+@keyframes runwayModalEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(12px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+/* BACKDROP */
+
+.runway-modal::backdrop {
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(5px);
+}
+
+
+/* PREVENT BACKGROUND SCROLLING */
+
+body:has(.runway-modal[open]) {
+    overflow: hidden;
+}
+
+
+/* CLOSE BUTTON */
+
+.modal-close {
+    position: absolute;
+    right: 15px;
+    top: 10px;
+
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+    border: none;
+
+    background: #fffdf9;
+    color: #29251f;
+
+    border-radius: 50%;
+
+    font-size: 28px;
+    line-height: 1;
+
+    cursor: pointer;
+    z-index: 2;
+
+    transition: background 0.3s, color 0.3s;
+}
+
+.modal-close:hover {
+    background: #29251f;
+    color: #fffdf9;
+}
+
+.modal-close:focus-visible {
+    outline: 2px solid #a68a64;
+    outline-offset: 3px;
+}
+
+
+/* MODAL GARMENT ART */
+
+.modal-art {
+    min-width: 0;
+    min-height: 450px;
+
+    background: #e8dfd2;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.modal-art svg {
+    width: 85%;
+    max-height: 380px;
+}
+
+
+/* MODAL INFORMATION */
+
+.modal-content {
+    min-width: 0;
+    padding: 45px 30px;
+    box-sizing: border-box;
+}
+
+.modal-content h2 {
+    font-family: Georgia, serif;
+    font-weight: 400;
+    font-size: 38px;
+    line-height: 1.2;
+    margin-top: 18px;
+    overflow-wrap: anywhere;
+}
+
+.modal-details {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.modal-details span {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #a68a64;
+    margin-bottom: 8px;
+}
+
+.modal-details strong {
+    font-size: 14px;
+    font-weight: 500;
+    overflow-wrap: anywhere;
+}
+
+.modal-content h3 {
+    font-family: Georgia, serif;
+    font-weight: 400;
+}
+
+#modalNotes {
+    line-height: 1.8;
+    font-size: 14px;
+    color: #80776d;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+
+/* ========================================
+   TABLET RESPONSIVENESS
+   ======================================== */
+
+@media (max-width: 1000px) {
+
+    .runway-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+   ======================================== */
+
+@media (max-width: 650px) {
+
+    .runway-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .runway-hero {
+        padding: 70px 20px;
+    }
+
+    .runway-hero h1 {
+        font-size: clamp(48px, 12vw, 65px);
+        letter-spacing: -2px;
+    }
+
+    .runway-subtitle {
+        font-size: 20px;
+    }
+
+    .runway-stat strong {
+        font-size: 28px;
+    }
+
+    .runway-stat span {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .exhibition-heading {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .exhibition-heading h2 {
+        font-size: 32px;
+    }
+
+    .runway-filters > * {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .runway-modal {
+        width: calc(100vw - 24px);
+        max-width: calc(100vw - 24px);
+        max-height: 90vh;
+        max-height: 90dvh;
+    }
+
+    .runway-modal[open] {
+        grid-template-columns: 1fr;
+    }
+
+    .modal-art {
+        min-height: 280px;
+        padding: 20px;
+    }
+
+    .modal-art svg {
+        max-height: 260px;
+    }
+
+    .modal-content {
+        padding: 30px 24px;
+    }
+
+    .modal-content h2 {
+        font-size: 30px;
+    }
+
+    .modal-details {
+        gap: 18px;
+    }
+
+    .modal-close {
+        right: 12px;
+        top: 12px;
+    }
+
+}
+
+
+/* ========================================
+   ACCESSIBILITY
+   ======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .runway-modal[open] {
+        animation: none;
+    }
+
+    .runway-card,
+    .garment-illustration,
+    .runway-button,
+    .view-design,
+    .modal-close {
+        transition: none;
+    }
+
+    .runway-card:hover,
+    .runway-card:hover .garment-illustration {
+        transform: none;
+    }
+
+}

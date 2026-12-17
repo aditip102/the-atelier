@@ -1,0 +1,175 @@
+/* =========================================
+   THE ATELIER — DESIGN STUDIO
+   ========================================= */
+
+.studio-layout {
+    max-width: 1400px;
+    margin: auto;
+    padding: 50px 6%;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.studio-controls {
+    padding: 35px;
+}
+
+.studio-controls h2 {
+    margin-top: 12px;
+    margin-bottom: 30px;
+}
+
+.hex-label {
+    display: block;
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 5px;
+    letter-spacing: 1px;
+}
+
+.studio-preview {
+    position: sticky;
+    top: 25px;
+    border: 1px solid var(--gold);
+    background: var(--white);
+    padding: 25px;
+}
+
+.preview-heading {
+    text-align: center;
+    padding: 15px 10px 25px;
+}
+
+.preview-heading h2 {
+    color: var(--burgundy);
+    font-size: 38px;
+    margin: 12px 0;
+    overflow-wrap: anywhere;
+}
+
+.live-badge {
+    font-size: 10px;
+    color: #54735A;
+    letter-spacing: 2px;
+}
+
+.fashion-canvas {
+    position: relative;
+    background: linear-gradient(
+            145deg,
+            #F3E9DD,
+            #E3CFC3
+    );
+    min-height: 480px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid var(--border);
+    padding: 25px;
+}
+
+.fashion-canvas::before {
+    content: "";
+    position: absolute;
+    inset: 12px;
+    border: 1px solid rgba(112, 28, 53, 0.2);
+    pointer-events: none;
+}
+
+.fashion-canvas svg {
+    width: 100%;
+    max-width: 330px;
+    height: auto;
+    filter: drop-shadow(
+            7px 10px 8px rgba(72, 16, 34, 0.12)
+    );
+}
+
+#garmentShape,
+#garmentDetails,
+#patternLayer,
+#shineLayer {
+    transition: fill 0.25s ease,
+    stroke 0.25s ease,
+    opacity 0.25s ease;
+}
+
+.preview-information {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 25px;
+    border: 1px solid var(--border);
+}
+
+.preview-information div {
+    padding: 18px 10px;
+    text-align: center;
+    border-right: 1px solid var(--border);
+}
+
+.preview-information div:last-child {
+    border-right: none;
+}
+
+.preview-information span {
+    display: block;
+    color: var(--muted);
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.preview-information strong {
+    display: block;
+    color: var(--burgundy);
+    font-family: var(--serif);
+    font-size: 19px;
+    font-weight: normal;
+    margin-top: 6px;
+}
+
+.preview-caption {
+    text-align: center;
+    margin-top: 22px;
+    color: var(--muted);
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+@media (max-width: 900px) {
+
+    .studio-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .studio-preview {
+        position: static;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .studio-controls {
+        padding: 20px;
+    }
+
+    .fashion-canvas {
+        min-height: 350px;
+    }
+
+    .preview-information {
+        grid-template-columns: 1fr;
+    }
+
+    .preview-information div {
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .preview-information div:last-child {
+        border-bottom: none;
+    }
+
+}

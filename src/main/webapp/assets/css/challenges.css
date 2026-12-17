@@ -1,0 +1,310 @@
+/* =========================================
+   THE ATELIER — DAILY MUSE
+   ========================================= */
+
+/* FEATURED CHALLENGE */
+
+.muse-feature {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(
+            135deg,
+            #35121e,
+            #701c35,
+            #4c1427
+    );
+    color: #fffaf3;
+    padding: 70px 40px;
+    text-align: center;
+    border: 1px solid #bfa17a;
+}
+
+.muse-feature::before {
+    content: "";
+    position: absolute;
+    inset: 15px;
+    border: 1px solid rgba(226,195,155,0.35);
+    pointer-events: none;
+}
+
+.muse-decoration {
+    font-size: 65px;
+    color: #e2c39b;
+    margin-bottom: 20px;
+}
+
+.muse-label {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 5px;
+    color: #e2c39b;
+}
+
+.muse-feature h2 {
+    color: #fffaf3;
+    font-family: Georgia, serif;
+    font-size: clamp(35px, 5vw, 65px);
+    font-weight: normal;
+    font-style: italic;
+    margin: 25px 0;
+}
+
+.muse-tags {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.muse-tags span {
+    padding: 8px 16px;
+    border: 1px solid rgba(226,195,155,0.5);
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: #e2c39b;
+}
+
+.muse-description {
+    max-width: 650px;
+    margin: 35px auto;
+    font-size: 17px;
+    line-height: 1.9;
+    color: #f3e5dc;
+}
+
+.muse-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.muse-primary {
+    background: #fffaf3;
+    color: #701c35;
+    border: 1px solid #fffaf3;
+}
+
+.muse-primary:hover {
+    background: #e2c39b;
+    color: #35121e;
+}
+
+.muse-secondary {
+    background: transparent;
+    color: #fffaf3;
+    border: 1px solid #e2c39b;
+}
+
+.muse-secondary:hover {
+    background: rgba(255,255,255,0.1);
+    color: #fffaf3;
+}
+
+.muse-bottom-text {
+    margin-top: 45px;
+    font-size: 9px;
+    letter-spacing: 5px;
+    color: #e2c39b;
+}
+
+/* CREATIVE PROCESS */
+
+.creative-process {
+    margin-top: 80px;
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.process-card {
+    text-align: center;
+    padding: 30px 20px;
+    border: 1px solid var(--border, #ddd4c9);
+    background: var(--white, #ffffff);
+}
+
+.process-number {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    color: var(--gold, #bfa17a);
+    font-style: italic;
+}
+
+.process-card h3 {
+    font-size: 24px;
+    margin: 15px 0;
+}
+
+.process-card p {
+    font-size: 13px;
+    color: var(--muted, #786c65);
+    line-height: 1.8;
+}
+
+/* CHALLENGE ARCHIVE */
+
+.challenge-archive {
+    margin-top: 80px;
+}
+
+.challenge-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.challenge-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--white, #ffffff);
+    border: 1px solid var(--border, #ddd4c9);
+    padding: 28px;
+    transition: transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.challenge-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(50,25,20,0.08);
+}
+
+.challenge-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.challenge-number {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--muted, #786c65);
+}
+
+.challenge-difficulty {
+    padding: 5px 10px;
+    font-size: 10px;
+    background: #eee7dc;
+    color: #705b44;
+}
+
+.challenge-difficulty[data-level="Beginner"] {
+    background: #e5eee3;
+    color: #486747;
+}
+
+.challenge-difficulty[data-level="Intermediate"] {
+    background: #f5e9d4;
+    color: #946a28;
+}
+
+.challenge-difficulty[data-level="Advanced"] {
+    background: #f2dce3;
+    color: #701c35;
+}
+
+.challenge-symbol {
+    font-size: 42px;
+    color: var(--gold, #bfa17a);
+    text-align: center;
+    margin: 25px 0;
+}
+
+.challenge-theme {
+    text-transform: uppercase;
+    color: var(--burgundy, #701c35);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.challenge-card h3 {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    margin: 12px 0;
+}
+
+.challenge-card p {
+    color: var(--muted, #786c65);
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.challenge-link {
+    margin-top: auto;
+    padding-top: 20px;
+    border-top: 1px solid var(--border, #ddd4c9);
+    text-decoration: none;
+    color: var(--burgundy, #701c35);
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.challenge-link:hover {
+    text-decoration: underline;
+}
+
+/* QUOTE SECTION */
+
+.muse-quote {
+    text-align: center;
+    margin: 80px 0 30px;
+    padding: 50px 30px;
+    background: #f1e9de;
+}
+
+.muse-quote span {
+    font-size: 60px;
+    color: #bfa17a;
+}
+
+.muse-quote h2 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    font-style: italic;
+    font-size: 35px;
+    color: #701c35;
+    margin: 10px 0 25px;
+}
+
+.muse-quote p {
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #786c65;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+
+    .process-grid,
+    .challenge-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .process-grid,
+    .challenge-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .muse-feature {
+        padding: 50px 25px;
+    }
+
+    .muse-actions {
+        flex-direction: column;
+    }
+
+    .muse-quote h2 {
+        font-size: 27px;
+    }
+
+}

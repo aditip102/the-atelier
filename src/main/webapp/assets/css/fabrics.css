@@ -1,0 +1,330 @@
+/* =========================================
+   THE ATELIER — FABRIC ARCHIVE
+   ========================================= */
+
+.fabric-intro {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 50px;
+}
+
+.fabric-intro h2 {
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.fabric-intro p {
+    color: var(--muted, #786c65);
+    line-height: 1.9;
+}
+
+.fabric-filters {
+    display: grid;
+    grid-template-columns: 2fr 1fr auto;
+    gap: 25px;
+    align-items: end;
+    padding: 25px;
+    background: var(--white, #ffffff);
+    border: 1px solid var(--border, #ddd4c9);
+}
+
+.fabric-filters .form-group {
+    margin-bottom: 0;
+}
+
+.fabric-filters .btn {
+    min-height: 48px;
+}
+
+.fabric-count {
+    margin: 25px 0;
+    color: var(--muted, #786c65);
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* FABRIC GRID */
+
+.fabric-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.fabric-card {
+    background: var(--white, #ffffff);
+    border: 1px solid var(--border, #ddd4c9);
+    overflow: hidden;
+    transition: transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.fabric-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(50, 25, 20, 0.08);
+}
+
+.fabric-card[hidden],
+#noFabrics[hidden] {
+    display: none;
+}
+
+/* FABRIC SAMPLES */
+
+.fabric-sample {
+    position: relative;
+    height: 220px;
+    background-color: #9b7d72;
+    background-image:
+            repeating-linear-gradient(
+                    0deg,
+                    transparent 0px,
+                    transparent 3px,
+                    rgba(255,255,255,0.09) 4px
+            ),
+            repeating-linear-gradient(
+                    90deg,
+                    transparent 0px,
+                    transparent 3px,
+                    rgba(0,0,0,0.07) 4px
+            );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    color: white;
+}
+
+.fabric-number {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-shadow: 0 1px 5px #000;
+}
+
+.fabric-sample-name {
+    font-family: Georgia, serif;
+    font-size: 35px;
+    font-style: italic;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.65);
+}
+
+/* SILK AND SATIN */
+
+.fabric-sample[data-texture="silk"],
+.fabric-sample[data-texture="satin"] {
+    background-image: linear-gradient(
+            125deg,
+            rgba(0,0,0,0.2),
+            rgba(255,255,255,0.45),
+            transparent,
+            rgba(255,255,255,0.25),
+            rgba(0,0,0,0.2)
+    );
+}
+
+/* LINEN AND COTTON */
+
+.fabric-sample[data-texture="linen"],
+.fabric-sample[data-texture="cotton"] {
+    background-image:
+            repeating-linear-gradient(
+                    0deg,
+                    rgba(255,255,255,0.15) 0px,
+                    transparent 2px,
+                    transparent 5px
+            ),
+            repeating-linear-gradient(
+                    90deg,
+                    rgba(0,0,0,0.1) 0px,
+                    transparent 2px,
+                    transparent 5px
+            );
+}
+
+/* VELVET */
+
+.fabric-sample[data-texture="velvet"] {
+    background-image: linear-gradient(
+            110deg,
+            rgba(0,0,0,0.5),
+            transparent,
+            rgba(255,255,255,0.18),
+            rgba(0,0,0,0.35)
+    );
+}
+
+/* DENIM */
+
+.fabric-sample[data-texture="denim"] {
+    background-image:
+            repeating-linear-gradient(
+                    45deg,
+                    rgba(255,255,255,0.18) 0px,
+                    transparent 2px,
+                    transparent 5px
+            );
+}
+
+/* LACE */
+
+.fabric-sample[data-texture="lace"] {
+    background-image:
+            radial-gradient(
+                    circle,
+                    rgba(255,255,255,0.4) 15%,
+                    transparent 17%
+            ),
+            radial-gradient(
+                    circle,
+                    rgba(255,255,255,0.3) 15%,
+                    transparent 17%
+            );
+    background-size: 24px 24px;
+    background-position: 0 0, 12px 12px;
+}
+
+/* CHIFFON AND ORGANZA */
+
+.fabric-sample[data-texture="chiffon"],
+.fabric-sample[data-texture="organza"] {
+    background-image:
+            linear-gradient(
+                    135deg,
+                    rgba(255,255,255,0.5),
+                    transparent,
+                    rgba(255,255,255,0.35)
+            );
+}
+
+/* WOOL AND TWEED */
+
+.fabric-sample[data-texture="wool"],
+.fabric-sample[data-texture="tweed"] {
+    background-image:
+            repeating-linear-gradient(
+                    45deg,
+                    rgba(0,0,0,0.13) 0px,
+                    transparent 3px,
+                    transparent 7px
+            ),
+            repeating-linear-gradient(
+                    -45deg,
+                    rgba(255,255,255,0.12) 0px,
+                    transparent 3px,
+                    transparent 7px
+            );
+}
+
+/* CARD CONTENT */
+
+.fabric-content {
+    padding: 28px;
+}
+
+.fabric-content h2 {
+    font-size: 30px;
+    margin: 12px 0;
+}
+
+.fabric-description {
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--muted, #786c65);
+    min-height: 85px;
+}
+
+.fabric-details {
+    margin: 25px 0;
+}
+
+.fabric-detail {
+    border-top: 1px solid var(--border, #ddd4c9);
+    padding: 15px 0;
+}
+
+.fabric-detail span {
+    color: var(--burgundy, #701c35);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.fabric-detail p {
+    margin-top: 6px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.fabric-link {
+    display: inline-block;
+    color: var(--burgundy, #701c35);
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.fabric-link:hover {
+    text-decoration: underline;
+}
+
+/* DESIGNER'S NOTE */
+
+.fabric-note {
+    margin-top: 80px;
+    padding: 65px 35px;
+    background: #701c35;
+    color: #fffaf3;
+    text-align: center;
+}
+
+.fabric-note .eyebrow {
+    color: #e2c39b;
+}
+
+.fabric-note h2 {
+    color: #fffaf3;
+    font-size: 40px;
+    margin: 20px 0;
+}
+
+.fabric-note p {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    line-height: 1.9;
+}
+
+.fabric-note .btn {
+    background: #fffaf3;
+    color: #701c35;
+    border-color: #fffaf3;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+
+    .fabric-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .fabric-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .fabric-filters {
+        grid-template-columns: 1fr;
+    }
+
+    .fabric-intro h2,
+    .fabric-note h2 {
+        font-size: 30px;
+    }
+
+}
